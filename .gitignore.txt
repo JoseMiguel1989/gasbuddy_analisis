@@ -1,0 +1,17 @@
+# Archivos de datos generados por el script
+gasbuddy_limpio.csv
+
+# Archivo de datos original (opcional, si prefieres no subirlo)
+# supermarket_sales - Sheet1.csv
+# gasbuddy.csv
+
+# Carpeta de gráficos generados (descomenta si prefieres no subir imágenes)
+# graficos/*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
